@@ -61,6 +61,8 @@ Boundary Particle 또한 매 스텝 재생성 또는 업데이트되어
   <em>Figure. Example of Boundary Particles generated around a PBD object.</em>
 </p>
 
+---
+
 ## 📌 System Architecture
 
 
